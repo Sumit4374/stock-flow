@@ -1,0 +1,58 @@
+syntax = "proto3";
+
+
+package inventory;
+option java_package = "com.stockflow.com.inventry";
+option java_multiple_files = true;
+option java_outer_classname = "InventryProto";
+
+service InventoryService {
+    rpc GetProduct (GetProductRequest) returns (ProductResponse);
+    rpc CheckStock (StockRequest) returns (StockResponse);
+    rpc ReserveStock (ReserveStockRequest) returns (ReserveStockResponse);
+    rpc ReleaseStock (ReleaseStockRequest) returns (ReleaseStockResponse);
+    rpc ListProducts (ListProductRequest) returns (stream ProductResponse);
+}
+
+message GetProductRequest {
+    string id = 1;
+}
+
+message ProductResponse {
+  string product_id = 1;
+  string name = 2;
+  int32 available_quantity = 3;
+  int64 price_in_paise = 4;
+}
+
+message StockRequest {
+  string product_id = 1;
+  int32 quantity = 2;
+}
+
+message StockResponse {
+  bool available = 1;
+  int32 available_quantity = 2;
+}
+
+message ReserveStockRequest {
+  string product_id = 1;
+  int32 quantity = 2;
+  string order_id = 3;
+}
+
+message ReserveStockResponse {
+  bool reserved = 1;
+  string reservation_id = 2;
+  string message=3;
+}
+
+message ReleaseStockRequest {
+  string reservation_id = 1;
+}
+
+message ReleaseStockResponse {
+  bool release = 1;
+}
+
+message ListProductRequest {}

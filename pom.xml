@@ -18,8 +18,8 @@
 
 	<properties>
 		<java.version>25</java.version>
-		<grpc.version>1.63.0</grpc.version>
-        <protobuf.version>3.25.3</protobuf.version>
+		<grpc.version>1.75.0</grpc.version>
+        <protobuf.version>3.25.5</protobuf.version>
         <grpc.spring.version>3.1.0.RELEASE</grpc.spring.version>
         <protobuf.plugin.version>0.6.1</protobuf.plugin.version>
         <os.plugin.version>1.7.1</os.plugin.version>
@@ -52,6 +52,12 @@
 				<version>${grpc.version}</version>
 				<type>pom</type>
 				<scope>import</scope>
+			</dependency>
+
+			<dependency>
+				<groupId>com.google.guava</groupId>
+				<artifactId>guava</artifactId>
+				<version>33.7.2-android</version>
 			</dependency>
 
 			<!-- Manage Protobuf dependency versions -->
