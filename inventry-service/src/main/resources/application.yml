@@ -1,0 +1,13 @@
+spring:
+    application:
+        name: inventory-service
+
+grpc:
+  server:
+    port: 9090
+    address: 127.0.0.1
+    reflection-service-enabled: true
+
+logging:
+  level:
+    '[com.stockflow.com.inventry]': DEBUG

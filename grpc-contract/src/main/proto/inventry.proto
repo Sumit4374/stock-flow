@@ -15,18 +15,18 @@ service InventoryService {
 }
 
 message GetProductRequest {
-    string id = 1;
+    string productId = 1;
 }
 
 message ProductResponse {
-  string product_id = 1;
+  string productId = 1;
   string name = 2;
   int32 available_quantity = 3;
   int64 price_in_paise = 4;
 }
 
 message StockRequest {
-  string product_id = 1;
+  string productId = 1;
   int32 quantity = 2;
 }
 
@@ -36,19 +36,19 @@ message StockResponse {
 }
 
 message ReserveStockRequest {
-  string product_id = 1;
+  string productId = 1;
   int32 quantity = 2;
-  string order_id = 3;
+  string orderId = 3;
 }
 
 message ReserveStockResponse {
   bool reserved = 1;
-  string reservation_id = 2;
+  string reservationId = 2;
   string message=3;
 }
 
 message ReleaseStockRequest {
-  string reservation_id = 1;
+  string reservationId = 1;
 }
 
 message ReleaseStockResponse {
