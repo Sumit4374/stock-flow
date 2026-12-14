@@ -1,4 +1,4 @@
-package com.stockflow.inventry_service.service;
+package com.stockflow.inventory_service.service;
 
 import static org.junit.Assert.assertEquals;
 import static org.junit.Assert.assertFalse;
@@ -9,10 +9,11 @@ import static org.junit.Assert.assertTrue;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 
-import com.stockflow.inventry_service.exceptions.InsufficientStockException;
-import com.stockflow.inventry_service.exceptions.ReservationConflictException;
-import com.stockflow.inventry_service.model.Reservation;
-import com.stockflow.inventry_service.repository.InventoryRepository;
+import com.stockflow.inventory_service.exceptions.InsufficientStockException;
+import com.stockflow.inventory_service.exceptions.ReservationConflictException;
+import com.stockflow.inventory_service.model.Reservation;
+import com.stockflow.inventory_service.repository.InventoryRepository;
+
 
 public class InventoryServiceTest {
 

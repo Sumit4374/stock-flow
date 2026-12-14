@@ -1,4 +1,4 @@
-package com.stockflow.inventry_service.grpc;
+package com.stockflow.inventory_service.grpc;
 
 import java.util.List;
 
@@ -12,13 +12,13 @@ import com.stockflow.com.inventry.ReserveStockResponse;
 import com.stockflow.com.inventry.StockRequest;
 import com.stockflow.com.inventry.StockResponse;
 import com.stockflow.com.inventry.InventoryServiceGrpc.InventoryServiceImplBase;
-import com.stockflow.inventry_service.exceptions.InsufficientStockException;
-import com.stockflow.inventry_service.exceptions.ProductNotFoundException;
-import com.stockflow.inventry_service.exceptions.ReservationConflictException;
-import com.stockflow.inventry_service.exceptions.ReservationNotFoundException;
-import com.stockflow.inventry_service.model.Product;
-import com.stockflow.inventry_service.model.Reservation;
-import com.stockflow.inventry_service.service.InventoryService;
+import com.stockflow.inventory_service.exceptions.InsufficientStockException;
+import com.stockflow.inventory_service.exceptions.ProductNotFoundException;
+import com.stockflow.inventory_service.exceptions.ReservationConflictException;
+import com.stockflow.inventory_service.exceptions.ReservationNotFoundException;
+import com.stockflow.inventory_service.model.Product;
+import com.stockflow.inventory_service.model.Reservation;
+import com.stockflow.inventory_service.service.InventoryService;
 
 import io.grpc.Status;
 import io.grpc.stub.StreamObserver;

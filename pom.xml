@@ -28,7 +28,7 @@
 
 	<modules>
 		<module>grpc-contract</module>
-		<module>inventry-service</module>
+		<module>inventory-service</module>
 		<module>order-service</module>
 	</modules>
 	

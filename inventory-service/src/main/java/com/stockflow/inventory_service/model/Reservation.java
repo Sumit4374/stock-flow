@@ -1,4 +1,4 @@
-package com.stockflow.inventry_service.model;
+package com.stockflow.inventory_service.model;
 
 public class Reservation {
     private String reservationId;

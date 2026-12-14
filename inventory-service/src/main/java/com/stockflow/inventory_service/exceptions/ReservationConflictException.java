@@ -1,4 +1,4 @@
-package com.stockflow.inventry_service.exceptions;
+package com.stockflow.inventory_service.exceptions;
 
 public class ReservationConflictException extends RuntimeException{
     public ReservationConflictException(String message){

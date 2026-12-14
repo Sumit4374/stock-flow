@@ -1,4 +1,4 @@
-package com.stockflow.inventry_service.repository;
+package com.stockflow.inventory_service.repository;
 
 import java.util.ArrayList;
 import java.util.List;
@@ -8,8 +8,8 @@ import java.util.concurrent.ConcurrentHashMap;
 
 import org.springframework.stereotype.Repository;
 
-import com.stockflow.inventry_service.model.Product;
-import com.stockflow.inventry_service.model.Reservation;
+import com.stockflow.inventory_service.model.Product;
+import com.stockflow.inventory_service.model.Reservation;
 
 import jakarta.annotation.PostConstruct;
 

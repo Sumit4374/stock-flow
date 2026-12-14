@@ -1,4 +1,4 @@
-package com.stockflow.inventry_service.service;
+package com.stockflow.inventory_service.service;
 
 
 import java.util.List;
@@ -7,13 +7,13 @@ import java.util.UUID;
 
 import org.springframework.stereotype.Service;
 
-import com.stockflow.inventry_service.exceptions.InsufficientStockException;
-import com.stockflow.inventry_service.exceptions.ProductNotFoundException;
-import com.stockflow.inventry_service.exceptions.ReservationConflictException;
-import com.stockflow.inventry_service.exceptions.ReservationNotFoundException;
-import com.stockflow.inventry_service.model.Product;
-import com.stockflow.inventry_service.model.Reservation;
-import com.stockflow.inventry_service.repository.InventoryRepository;
+import com.stockflow.inventory_service.exceptions.InsufficientStockException;
+import com.stockflow.inventory_service.exceptions.ProductNotFoundException;
+import com.stockflow.inventory_service.exceptions.ReservationConflictException;
+import com.stockflow.inventory_service.exceptions.ReservationNotFoundException;
+import com.stockflow.inventory_service.model.Product;
+import com.stockflow.inventory_service.model.Reservation;
+import com.stockflow.inventory_service.repository.InventoryRepository;
 
 @Service 
 public class InventoryService {

@@ -8,7 +8,7 @@
 		<version>1.0.0-SNAPSHOT</version>
 		<relativePath>../pom.xml</relativePath>
 	</parent>
-	<artifactId>inventry-service</artifactId>
+	<artifactId>inventory-service</artifactId>
 	<packaging>jar</packaging>
 	<name>inventry-service</name>
 	<dependencies>
