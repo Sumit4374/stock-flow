@@ -89,6 +89,7 @@ public class InventoryService {
     }
 
     public synchronized boolean releaseStock(String reservationId){
+        validateId(reservationId, "Reservation ID");
         Reservation reservation = repository.getReservationById(reservationId).orElseThrow(
             () -> new ReservationNotFoundException("Reservation not found "+reservationId)
         );

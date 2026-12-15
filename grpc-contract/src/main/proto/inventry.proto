@@ -52,7 +52,7 @@ message ReleaseStockRequest {
 }
 
 message ReleaseStockResponse {
-  bool release = 1;
+  bool released = 1;
 }
 
 message ListProductRequest {}

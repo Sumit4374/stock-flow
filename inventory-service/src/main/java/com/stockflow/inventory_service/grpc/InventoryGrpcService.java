@@ -83,7 +83,7 @@ public class InventoryGrpcService extends InventoryServiceImplBase {
 			}			
 			Product product = service.getProduct(request.getProductId());
 			StockResponse response = StockResponse.newBuilder()
-										.setAvailable(product.getAvailableQuantity() > quantity)
+										.setAvailable(product.getAvailableQuantity() >= quantity)
 										.setAvailableQuantity(product.getAvailableQuantity())
 										.build();
 			responseObserver.onNext(response);
@@ -120,7 +120,7 @@ public class InventoryGrpcService extends InventoryServiceImplBase {
 				request.getReservationId()
 			);
 			ReleaseStockResponse response = ReleaseStockResponse.newBuilder()
-												.setRelease(released)
+												.setReleased(released)
 												.build();
 			responseObserver.onNext(response);
 			responseObserver.onCompleted();
