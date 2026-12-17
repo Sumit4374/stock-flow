@@ -6,11 +6,13 @@ import jakarta.validation.constraints.Positive;
 /**
  * OrderRequest
  */
-public class OrderRequest {
-
+public record OrderRequest(
     @NotBlank(message = "Product Id cannot be emtpy.")
-    String productId;
+    String productId,
 
     @Positive(message = "Quantity must be greater than Zero")
-    int quantity;
-}
+    int quantity
+) {
+} 
+
+    
